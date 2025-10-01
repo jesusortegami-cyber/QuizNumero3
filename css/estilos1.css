@@ -1,0 +1,119 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  height: 100%;
+  font-family: 'Arial', sans-serif;
+  background-color: #f63059;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.pageTitle {
+  background-color: #f63059;
+  padding: 40px 20px 10px;
+  text-align: center;
+}
+
+.pageTitle h1 {
+  color: white;
+  font-size: 90px;
+  font-weight: bold;
+}
+
+
+.flexContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 20px;
+}
+
+.servicesSection {
+  background-color: #111;
+  padding: 60px 30px;
+  border-radius: 10px;
+  max-width: 1200px;
+  width: 95%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+.servicesSection h2 {
+  color: white;
+  margin-bottom: 50px;
+  font-size: 2em;
+}
+
+
+.servicesContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+}
+
+
+.serviceBox {
+  background-color: #1f1f1f;
+  padding: 30px 20px;
+  border-radius: 10px;
+  text-align: center;
+  flex: 1 1 300px;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: transform 0.3s ease;
+}
+
+
+.serviceBox i {
+  font-size: 2.5em;
+  margin-bottom: 15px;
+  color: white;
+}
+
+
+.serviceBox img.custom-icon {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 15px;
+  object-fit: contain;
+}
+
+
+.serviceBox h3 {
+  color: #d2691e;
+  margin-bottom: 10px;
+  font-size: 1.2em;
+}
+
+
+.serviceBox p {
+  color: #ccc;
+  font-size: 0.95em;
+}
+
+
+.serviceBox.highlighted {
+  background-color: #d2691e;
+}
+
+.serviceBox.highlighted i,
+.serviceBox.highlighted h3,
+.serviceBox.highlighted p {
+  color: #fff;
+}
+
